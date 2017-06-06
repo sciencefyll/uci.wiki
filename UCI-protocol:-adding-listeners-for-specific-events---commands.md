@@ -1,5 +1,3 @@
-# UCI protocol: adding listeners for specific events / commands
-
 This give demonstrate code usage to handle commands sent by the GUI or connected unit.
 Assumptions:
  * You create references of the first uci::Listener instance, and not copies.
