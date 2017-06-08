@@ -7,8 +7,7 @@ Assumptions:
 Quitting the program.
 
 
-```
-#!c++
+```cpp
 // Write a lambda function that should be called.
 auto listener = [&](std::map<std::string, std::string> arguments) {
   // Here you write some code that will quit the engine. Turning it off...
