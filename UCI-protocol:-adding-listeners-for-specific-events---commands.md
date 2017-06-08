@@ -9,7 +9,7 @@ Quitting the program.
 
 ```cpp
 // Write a lambda function that should be called.
-auto listener = [&](std::map<std::string, std::string> arguments) {
+auto listener = [&](arguments_t arguments) { // ::uci::arguments_t = std::map<std::string, std::string>
   // Here you write some code that will quit the engine. Turning it off...
   engine.quit(); // this comes into the scope as a reference, [&]
 };
